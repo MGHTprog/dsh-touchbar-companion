@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-touchbar-companion-bridge
+      name: dsh-touchbar-companion-bridge
+      config: {}
