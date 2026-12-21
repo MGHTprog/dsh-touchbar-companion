@@ -13,3 +13,7 @@ Each connection sends one UTF-8 JSON record terminated by a newline; it receives
 - `{"op":"state"}` → `{"state":null}` or a state object with `revision`, `locale`, `tasks` (`id`, `label`, `selected`, optional `stats`) and `controls` (`kind`, `label`, `enabled`, optional model/permission `choices`). `stats` holds `startedAt` (epoch milliseconds), `turns` and `tokens`; unknown values are `null`. Metric-only updates do not invalidate a gesture revision.
 - `{"op":"tap","revision":"…","kind":"task","id":"…"}` or `{…,"kind":"send"}` (also `stop`, `model`, `permission`) → `{"ok":true}` or `{"ok":false}`. Supply the published choice `id` for a direct model or permission selection.
 - Do not retry a tap after an ambiguous response. Use only the newest revision visible to the user.
+
+## License
+
+The original bridge code and assets in this version are licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). This does not change the terms of previous releases or of DeepSeek Harness.
