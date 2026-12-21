@@ -41,3 +41,7 @@ ELECTRON_RUN_AS_NODE=1 "$DSH_NODE_EXECUTABLE" --test plugin/tests/client.test.js
 `Bridge connected; no focused DSH view` 表示 Host 桥接已启动，但当前没有合格的前台 DSH 会话视图。`Bridge unavailable` 表示助手无法连到插件；先确认桌面端而非浏览器打开、版本符合、插件已启用，再看 [插件说明](plugin/README.md) 的诊断信息。
 
 实体 Touch Bar 无副作用验证：退出正在运行的普通助手，执行 `node tests/display-fixture.mjs`，切到 DSH 窗口并轻点 **模拟任务 B** 或模型列表中的第二个选项。正常会输出 `Native tap received on demo task 1` 或 `Native tap received on demo model 1`；演示不连接真实 DSH 会话，60 秒后退出。
+
+## 许可证
+
+本版本独立助手和桥接插件的原创内容采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。不涵盖 DeepSeek Harness、macOS 或其他第三方软件，不改变历史发布的既有授权。

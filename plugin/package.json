@@ -1,11 +1,12 @@
 {
   "name": "dsh-touchbar-companion-bridge",
   "version": "0.2.1",
+  "license": "SEE LICENSE IN LICENSE",
   "description": "Local bridge for the Touch Bar companion for DeepSeek Harness Desktop.",
   "type": "module",
   "engines": { "dsh": "0.2.3-alpha.4 || ^0.3.0-rc.3" },
   "exports": { ".": "./index.js", "./client": "./client.js", "./locale/*.json": "./locale/*.json", "./icon": "./icon.svg" },
-  "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "icon.svg", "README.md"],
+  "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "icon.svg", "README.md", "LICENSE"],
   "scripts": { "test": "node --test tests/*.test.js" },
   "dsh": {
     "bundle": { "patch": "./cordis.patch.yml" },
